@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong>Bravin Musungu</strong>
+    <nav>
+      <a href="#about">About</a>
+      
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Hi, I'm Bravin.</h1>
+        <p>I am a cyber security speciallist</p>.</p>
+        <a class="button" href="#contact">Contact me</a>
+      </div>
+      <!-- ADD YOUR PICTURE: put a file named photo.jpg in this folder -->
+      <div class="photo">
+        <span>Add photo.jpg here</span>
+        <img src="br.jpeg" alt="Portrait of Your Name" onerror="this.remove()">
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>I am a very skilled person in the security sector . I am able to use firewall & protect devices from fraud.
+        I am adaptable , urged & eager to gain new knowledge , & committed to approaching every responsibilitry
+        with dedication , clarity , and a positive attitude. I believe in hardwork , consistency at maintaining 
+        high standards in everything I do.
+      </p>
+      
+    </section>
+
+    
+
+    <section id="contact">
+      <h2>Reach me</h2>
+      <!-- CHANGE YOUR CONTACT DETAILS HERE -->
+      <p>Email: <a href="mailto:musungubravin4@gmail.com">musungubravin4@gmail.com</a></p>
+      <p>Phone: <a href="tel:+254707272822">+254 707 272 822</a></p>
+      <p>WhatsApp: <a href="https://wa.me/254707272822">Send a message</a></p>
+      
+
+      <form id="contact-form">
+        <label>Your name <input id="name" required></label>
+        <label>Message <textarea id="message" rows="4" required></textarea></label>
+        <button class="button" type="submit">Write email</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year"></span> Bravinmusungu</footer>
+  <script src="script.js"></script>
+</body>
+</html>
